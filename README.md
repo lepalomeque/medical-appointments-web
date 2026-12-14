@@ -6,6 +6,15 @@ Panel en React y TypeScript para [medical-appointments-api](https://github.com/l
 
 Proyecto de portafolio con datos ficticios.
 
+![Agenda del día](docs/agenda.jpg)
+
+<details>
+<summary>Pacientes</summary>
+
+![Listado y alta de pacientes](docs/pacientes.jpg)
+
+</details>
+
 ## Tecnologías
 
 - React 19, TypeScript y Vite

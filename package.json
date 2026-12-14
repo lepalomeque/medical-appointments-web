@@ -30,5 +30,11 @@
     "typescript": "~5.9.0",
     "vite": "^8.4.3",
     "vitest": "^5.1.2"
+  },
+  "author": "Leiver Palomeque",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lepalomeque/medical-appointments-web.git"
   }
 }

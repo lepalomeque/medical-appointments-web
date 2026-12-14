@@ -193,8 +193,11 @@ th {
 }
 
 td.actions {
-  display: flex;
-  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+td.actions button + button {
+  margin-left: 0.4rem;
 }
 
 td.actions button {
